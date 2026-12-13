@@ -31,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=8bd4bfab" width="300" alt="An object gaining versions; a delete marker hides the latest one"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=ee254ada" width="300" alt="An object gaining versions; a delete marker hides the latest one"></p>
 
 On the first working day of the month, somebody ran a script against the wrong bucket: the monthly report was overwritten with garbage and the customer list was deleted. Finance is waiting for the report. S3 keeps your data safe for years, but by default it also keeps your **mistakes**: durable is not the same as undoable.
 
